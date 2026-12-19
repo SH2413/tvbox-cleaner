@@ -1,2 +1,1 @@
 https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json
-https://jihulab.com/duomv/apps/-/raw/main/fast.json
