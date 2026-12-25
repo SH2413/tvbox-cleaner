@@ -1,94 +1,50 @@
 [
   [
     "https://13537.kstore.vip/tvbox/test.json",
-    94.66666666666667
+    82.66666666666667
   ],
   [
-    "http://124.223.214.31:8/api.json",
-    100.0
+    "https://9280.kstore.vip/newwex.json",
+    98.0
   ],
   [
     "https://9280.kstore.space/wex.json",
-    92.0
+    99.0
   ],
   [
-    "http://47.96.82.41:5188/api.json",
-    100.0
-  ],
-  [
-    "https://9280.kstore.space/newwex.json",
-    89.33333333333333
-  ],
-  [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-    94.33333333333333
-  ],
-  [
-    "https://tv.203511.xyz/0821.json",
-    100.0
-  ],
-  [
-    "http://宝盒接口.top",
-    100.0
-  ],
-  [
-    "http://zhangqun1818.serv00.net/zq/api.json",
-    91.33333333333333
-  ],
-  [
-    "https://codeberg.org/wei88976862/tvbox001/raw/branch/main/fty.json",
-    97.33333333333333
-  ],
-  [
-    "https://clun.top/box.json",
-    100.0
-  ],
-  [
-    "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-    100.0
-  ],
-  [
-    "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-    86.66666666666667
-  ],
-  [
-    "https://cyuan.netlify.app/tvbox/duo.json",
-    86.66666666666667
-  ],
-  [
-    "https://jihulab.com/duomv/apps/-/raw/main/fast.json",
-    100.0
-  ],
-  [
-    "http://ztha.top/TVBox/GYCK.json",
-    92.0
+    "https://pastebin.com/raw/sbPpDm9G",
+    95.66666666666667
   ],
   [
     "https://qist.wyfc.qzz.io/jsm.json",
     100.0
   ],
   [
-    "https://pastebin.com/raw/sbPpDm9G",
-    90.0
+    "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+    100.0
+  ],
+  [
+    "http://ztha.top/TVBox/GYCK.json",
+    89.66666666666667
+  ],
+  [
+    "http://47.96.82.41:5188/api.json",
+    75.0
+  ],
+  [
+    "http://宝盒接口.top",
+    100.0
+  ],
+  [
+    "https://codeberg.org/wei88976862/tvbox001/raw/branch/main/fty.json",
+    100.0
+  ],
+  [
+    "https://jihulab.com/duomv/apps/-/raw/main/fast.json",
+    100.0
   ],
   [
     "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-    100.0
-  ],
-  [
-    "https://qist.wyfc.qzz.io/xiaosa/api.json",
-    92.66666666666667
-  ],
-  [
-    "https://9280.kstore.vip/newwex.json",
-    89.33333333333333
-  ],
-  [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
-    100.0
-  ],
-  [
-    "https://盒子迷.top/禁止贩卖",
     100.0
   ],
   [
@@ -96,7 +52,47 @@
     100.0
   ],
   [
-    "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+    "https://cyuan.netlify.app/tvbox/duo.json",
+    81.0
+  ],
+  [
+    "http://124.223.214.31:8/api.json",
+    73.33333333333333
+  ],
+  [
+    "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+    100.0
+  ],
+  [
+    "http://zhangqun1818.serv00.net/zq/api.json",
+    74.0
+  ],
+  [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+    96.0
+  ],
+  [
+    "https://qist.wyfc.qzz.io/xiaosa/api.json",
+    97.66666666666667
+  ],
+  [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+    100.0
+  ],
+  [
+    "https://9280.kstore.space/newwex.json",
+    93.33333333333333
+  ],
+  [
+    "https://tv.203511.xyz/0821.json",
+    100.0
+  ],
+  [
+    "https://clun.top/box.json",
+    97.33333333333333
+  ],
+  [
+    "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
     100.0
   ]
 ]
